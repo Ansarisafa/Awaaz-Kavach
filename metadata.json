@@ -1,0 +1,6 @@
+{
+  "name": "Awaaz Kavach",
+  "description": "A voice-first AI scam shield helping Indians identify suspicious phone calls, WhatsApp messages, SMS alerts, and payment requests.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
